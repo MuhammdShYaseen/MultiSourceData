@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiSourceData", "MultiSourceData\MultiSourceData.csproj", "{36B7B9D5-C3FD-4271-BFE4-63BBBAAB486B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36B7B9D5-C3FD-4271-BFE4-63BBBAAB486B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36B7B9D5-C3FD-4271-BFE4-63BBBAAB486B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36B7B9D5-C3FD-4271-BFE4-63BBBAAB486B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36B7B9D5-C3FD-4271-BFE4-63BBBAAB486B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {25772E2E-B772-4371-B846-9576D73D356C}
+	EndGlobalSection
+EndGlobal
