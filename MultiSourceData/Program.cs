@@ -84,11 +84,7 @@ namespace MultiSourceData
             return item;
         }
 
-        static async IAsyncEnumerable<List<Dictionary<string, object?>>> FetchDataFromDatabaseAsync(
-            string connectionString, 
-            string tableName, 
-            Dictionary<string, string> fields,
-            int batchSize = 1000)
+        static async IAsyncEnumerable<List<Dictionary<string, object?>>> FetchDataFromDatabaseAsync(string connectionString,  string tableName, Dictionary<string, string> fields, int batchSize = 1000)
         {
             if (batchSize <= 0) batchSize = 1000;
             
